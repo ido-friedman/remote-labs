@@ -310,7 +310,18 @@ wrong, you find out having spent time rather than money.
 
 ## 7. Open decisions carried forward
 
-- **D1** — Lab as moat (B) or complement (A)?
+- **D1** — Lab as moat (B) or complement (A)? **New evidence from pass 2, leaning toward B
+  (own the atoms), against the plan's original AWS-style intuition — see
+  [research/PASS-2-STATUS.md §2.3](research/PASS-2-STATUS.md).** Margins invert the software-AWS
+  assumption in physical execution specifically: Xometry's asset-light marketplace segment runs
+  **34.7% gross margin**; Protolabs' owned-factory segment runs **49%**; Twist (vertically
+  integrated) runs **50.7%**. Owning beats brokering, and none of it earns software margins. This
+  is reinforced by the GPT-5 × Ginkgo result (§2.5 there): the frontier AI lab with the most
+  capital and the strongest incentive to buy execution over an API instead partnered bilaterally
+  with a company that **already owned the atoms** — Ginkgo came to the deal owning the lab, not
+  the other way around. Both data points point toward Version B (or at minimum, toward owning a
+  real backend early rather than staying a pure thin-API layer) more strongly than the plan
+  assumed when D1 was first opened.
 - **D2** — Company with a 12-month conversion trigger, or long research project? **Provisionally
   resolved 2026-09-07: "Stripe for science" — a for-profit company, VC-fundable, but explicitly
   mission-first (judged partly by science enabled, not only revenue captured).** This rules out
@@ -319,7 +330,12 @@ wrong, you find out having spent time rather than money.
   §3 for why the top-ranked near-term idea (own an electrochemistry instrument via INIES) and the
   literal Stripe shape (a thin API over *other people's* capacity) pull in different directions,
   and the recommended sequencing (use the owned-instrument pilot as the first backend behind an
-  API designed to plug in more, rather than letting it become the whole business).
+  API designed to plug in more, rather than letting it become the whole business). **The margin
+  and Ginkgo-owned-the-atoms evidence above (D1) strengthens this sequencing recommendation
+  specifically** — literal "Stripe for science" (thin layer, zero owned capacity) looks weaker as
+  a starting shape than "own one real backend, publish an API over it, add other people's
+  capacity later," which is closer to what every successful comparable (Ginkgo, Protolabs, Twist)
+  actually did.
 - **D3** — Domain selection criterion: accessibility (if professor is real) vs. overhead:physics ratio.
 - **D4** — Study three sciences, or recruit one person who already knows one? *(deferred behind D2)*
 - **D5** — API unit of work: primitives vs. intents. MCP is transport, not an answer to this.

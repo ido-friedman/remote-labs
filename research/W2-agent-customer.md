@@ -1,5 +1,12 @@
 # W2 — Does the agent-customer exist today?
 
+> **Extended by a second research pass — see
+> [players/ai-for-science-validation.md](players/ai-for-science-validation.md)** (this file's
+> company table, deepened to 14 companies) and
+> [players/academic-sdls.md](players/academic-sdls.md) §1.4 (the A-Lab correction below is
+> overstated here — see the correction box in that section for the accurate, primary-sourced
+> account before citing A-Lab anywhere).
+
 Status: first pass, web research only. Answers K1 (does demand exist yet).
 
 ---
@@ -45,6 +52,18 @@ may not exist" risk from the prior.
 
 ### A-Lab (Berkeley Lab / LBNL) — important correction to the prior
 
+> **Correction (2026-09-11, knowledge-base audit):** the paragraph below overstates what happened
+> — it reads as a full debunking ("not actually novel," "retracted"). The primary-sourced account
+> in [players/academic-sdls.md](players/academic-sdls.md) §1.4 (fetched directly from Nature's
+> Author Correction, DOI 10.1038/s41586-025-09992-y, and PMC12872444) is narrower and more
+> accurate: the correction reclassifies novelty as "new to the prediction platform, not
+> necessarily new to science," moving the headline count from 41/58 to **36/57** (36 of 40
+> re-analyzed successes confirmed, 4 reclassified inconclusive, 1 dropped for training-data
+> contamination) — a ~12% reduction, not a zeroing-out. **This is a correction, not a retraction**
+> — no expression of concern or retraction exists on the paper. Read `academic-sdls.md` §1.4 for
+> the full account before citing A-Lab anywhere; the paragraph below is kept for history but should
+> not be cited as-is.
+
 - Original Nature paper (Nov 2023, Szymanski et al.): claimed **41 novel inorganic compounds
   synthesized from 58 targets over 17 days** of autonomous operation, combining ML-guided target
   selection, robotic synthesis, and automated XRD characterization.
@@ -53,14 +72,15 @@ may not exist" risk from the prior.
   Database** — i.e., not actually novel. Nature issued a formal correction notice on 2026-01-19.
   ([Chemistry World](https://www.chemistryworld.com/news/new-analysis-raises-doubts-over-autonomous-labs-materials-discoveries/4018791.article), [C&EN](https://cen.acs.org/research-integrity/Nature-robot-chemist-paper-corrected/104/web/2026/01), [Nature paper](https://www.nature.com/articles/s41586-023-06734-w))
 - **This directly matters for K2/W3, not just W1/K4:** the flagship public demonstration of an
-  autonomous "propose → synthesize → verify" loop had its central novelty claim retracted after
-  independent scrutiny two years later. This is concrete evidence for the risk CONCEPT.md §6
-  already names ("connecting a tireless hypothesis generator to an uncharacterized measurement
-  device... industrializes the production of false positives") — it happened to the most
-  celebrated public example of exactly this kind of loop, published in the most prestigious venue,
-  and it took ~2 years of independent replication effort to catch. Worth citing directly when
-  making the case for W6 (reproducibility as the product) — this is a real, dated instance, not a
-  hypothetical.
+  autonomous "propose → synthesize → verify" loop had its central novelty claim narrowed after
+  independent scrutiny two years later — see the correction box above for the accurate scope of
+  what was actually walked back. This is still concrete evidence for the risk CONCEPT.md §6 names
+  ("connecting a tireless hypothesis generator to an uncharacterized measurement device...
+  industrializes the production of false positives") — it happened to the most celebrated public
+  example of exactly this kind of loop, published in the most prestigious venue, and it took ~2
+  years of independent replication effort to catch, even at the narrower, corrected scope. Worth
+  citing when making the case for W6 (reproducibility as the product) — **but cite
+  `academic-sdls.md` §1.4's account, not the bullet above, to avoid overstating the finding.**
 
 ### Coscientist (CMU, Gabe Gomes lab)
 

@@ -106,6 +106,46 @@ independent cross-operator verification or to selling "trust" to an external buy
 agent that didn't run the experiment itself). No evidence found of Riffyn or comparable ELN/LIMS
 platforms selling cross-lab replication or reproducibility guarantees as a product.
 
+## 7. Correction from pass 2: an entire commercial industry already sells the coarse version of this
+
+> Added 2026-09 after a second research pass. See
+> [PASS-2-STATUS.md §2.2](PASS-2-STATUS.md) and
+> [topics/trust-accreditation-market.md](topics/trust-accreditation-market.md) for the full
+> writeup — summarized here because it directly revises §§1–6 above.
+
+The original W6 search scope (academic replication, within-lab traceability tooling) missed an
+entire adjacent industry: **proficiency testing and external quality assessment (PT/EQA)**.
+
+- PT/EQA sends identical samples to independent labs and scores agreement (z-scores,
+  zeta-scores, Youden plots) against a robust consensus value — sold as a standing commercial
+  subscription, often regulator-mandated for accredited labs. **RIQAS has 85,000+ participating
+  labs; Bio-Rad EQAS 30,000+.** This is at real, audited commercial scale — an industry sized in
+  the ~$1.4–1.5B/yr range — not a grant-funded one-off.
+- **ISO/IEC 17025** is the accreditation standard that formalizes lab competence and often
+  requires PT participation as a condition of accreditation. **Certified Reference Materials
+  (CRMs)**, distinct from NIST's own Standard Reference Materials discussed in §4 above, are the
+  commercial layer of traceable reference standards labs buy to demonstrate ongoing measurement
+  validity.
+- **The narrow claim survives:** none of PT/EQA, ISO 17025, or CRMs provide **real-time,
+  per-invocation, machine-readable** trust attestation. PT/EQA is quarterly, per-lab (not
+  per-run), and the whole loop — sample out, result in, score back — is human-mediated with
+  weeks of latency. That is the actual, still-real, but considerably smaller gap than "nobody
+  currently produces" trust evidence at all.
+- **Not fully closed:** no evidence was found, in either research pass, that any cloud lab
+  (Emerald Cloud Lab, Strateos, Chemify, Ginkgo, etc.) has ever held ISO/IEC 17025 accreditation.
+  Accreditor directories were not cross-checked directly — this is flagged as the highest-value
+  single follow-up item remaining in this file.
+- **GLP tension:** Good Laboratory Practice requires a named human Study Director for
+  submission-grade regulated data. No FDA guidance anywhere mentions self-driving labs. This is a
+  hard constraint on any version of this pitch aimed at regulated (pharma-submission-grade)
+  customers, separate from the PT/EQA finding above.
+
+**Revised bottom line:** §§1–6's "nobody sells reproducibility" needs to be read as "nobody
+sells reproducibility **as a synchronous, per-run, machine-readable API product** — the
+market for slower, coarser, human-mediated cross-lab trust already exists and is worth
+$1.4–1.5B/yr." That's a materially different pitch: compete against and interoperate with an
+existing accreditation/PT industry, not create demand from nothing.
+
 ## Synthesis, relative to the RESEARCH-PLAN prior
 
 The prior stated: *"this is your most defensible long-term position... the field is starving for

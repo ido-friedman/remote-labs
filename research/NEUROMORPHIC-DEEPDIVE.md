@@ -1,5 +1,12 @@
 # Neuromorphic (YC S26) — Deep Dive
 
+> **Cross-checked by a second research pass — see
+> [players/new-entrants-2026.md](players/new-entrants-2026.md) lines 45–61.** Unusually, this
+> deep-dive is the more thorough of the two (it has forward-looking pivot-trigger analysis Pass 2's
+> compressed survey format doesn't attempt) — but adopt Pass 2's hedge on the unverified
+> "1,500–2,000+ tasks, 97%+ success" figures below: it tags them **[reported — company's own
+> claim, no independent corroboration found]**, a caveat this file lacks.
+
 Extends [research/GLOBAL-PARTNERS.md](GLOBAL-PARTNERS.md) §4, which flagged Neuromorphic as a
 company worth a dedicated look. Compiled 2026-09-07.
 

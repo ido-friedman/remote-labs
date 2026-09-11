@@ -32,20 +32,40 @@ building it. This professor is one of the only people who can tell you why, firs
 
 ---
 
-## 1. Core questions (the original six, unchanged)
+## 1. Core questions
 
-1. From deciding to run an experiment to having the number in hand — what's the wall-clock
+> **Lead question changed after a second research pass** — see
+> [research/PASS-2-STATUS.md §6](research/PASS-2-STATUS.md). Pass 2's evidence (published closed
+> loops converge in 10–30 runs, not thousands; a 0.1 change in screening-model validity beats a
+> 10–100x throughput change) suggests the honest answer to the old lead question ("if you had
+> 100x throughput...") is "not much," and asking it first wastes the meeting on a question the
+> desk research has already mostly answered. The new lead question tests the part of the thesis
+> that pass 2 *strengthened* — trust in a single result — instead.
+
+1. **[new lead question]** When you don't believe a number, what do you do to check it, and what
+   does that cost you in time?
+2. From deciding to run an experiment to having the number in hand — what's the wall-clock
    time, and how much of it is the experiment actually running?
-2. What's the most-contended instrument, and what does its queue look like?
-3. When a run fails, how do you find out, and how long after?
-4. How much of a protocol is written down vs. in a postdoc's head?
-5. Who else could run your protocol and get your answer? Has anyone tried?
-6. If you could run 100x the experiments at the same cost, what would you actually do
-   differently?
+3. What's the most-contended instrument, and what does its queue look like?
+4. When a run fails, how do you find out, and how long after?
+5. How much of a protocol is written down vs. in a postdoc's head? *(Still unanswered anywhere
+   in the literature — [research/W3-protocol-translation.md](research/W3-protocol-translation.md)
+   — only a working scientist can answer it.)*
+6. Who else could run your protocol and get your answer? Has anyone tried? *(Pass 2 found an
+   entire PT/EQA industry answers this for regulated analytical labs but not for research labs —
+   [research/topics/trust-accreditation-market.md](research/topics/trust-accreditation-market.md)
+   — worth naming that contrast if it doesn't come up naturally.)*
+7. **[demoted, kept for context]** If you could run 100x the experiments at the same cost, what
+   would you actually do differently?
 
-**What to listen for on #6:** if the honest answer is "nothing, I'd still be limited by what I
-can think of and interpret" — that's a serious blow to the whole thesis. You want to hear it now,
-from a friendly source, not in year three.
+**What to listen for on #1 (the new lead question):** this is now the sharpest test of the
+surviving thesis — machine-checkable trust in a single physical result, not throughput. A vague
+or expensive answer ("I mostly just trust it," or "re-running it myself, which takes weeks") is a
+strong positive signal for the reframed pitch.
+
+**What to listen for on #7 (kept for context):** if the honest answer is "nothing, I'd still be
+limited by what I can think of and interpret" — that's still worth hearing, but it's no longer a
+surprise; pass 2's desk research already points that way.
 
 ---
 

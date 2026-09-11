@@ -1,5 +1,11 @@
 # Ginkgo Cloud Lab (2026) — Self-Serve API Status
 
+> **Extended by a second research pass — see
+> [players/execution-platforms.md](players/execution-platforms.md) §2.** That file's own §5
+> self-audits the relationship ("no contradiction, only extension") and it checks out: every fact
+> here still matches. Pass 2 adds real new material this file doesn't have — the OpenAI/GPT-5
+> 36,000-experiment collaboration and PNNL/DOE systems-integration contracts.
+
 Extends [research/W7-addendum2-moe-eca-and-2026-update.md](W7-addendum2-moe-eca-and-2026-update.md) §2b
 and [research/W1-graveyard.md](W1-graveyard.md). Compiled 2026-09-07. Question being answered: does
 Ginkgo Cloud Lab ship a genuine self-serve/programmatic API for ordering physical experiments — which

@@ -1,5 +1,12 @@
 # W1 — The Graveyard and the Living
 
+> **Extended and corrected by a second research pass — see
+> [players/cloud-lab-survivors.md](players/cloud-lab-survivors.md) §6** ("Corrections to existing
+> research (vs. W1-graveyard.md)"), which include a material one: the Lilly/Strateos "Life
+> Sciences Studio" partnership cited below as a flagship proof point ended — Lilly sold the
+> majority of that lab to Arctoris (2024-09-12). Read that section before citing this file's
+> Strateos/Arctoris material as current.
+
 Research for RESEARCH-PLAN.md workstream W1 (→ K4, K1). Compiled 2026-09-07 from public
 reporting, company statements, and SEC filings. Not a primary-source deep-dive on internal
 financials (private-company data is limited to what's disclosed publicly) — treat funding/headcount

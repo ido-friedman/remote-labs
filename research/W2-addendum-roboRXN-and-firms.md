@@ -1,5 +1,12 @@
 # W2 addendum — RoboRXN, make-on-demand chemistry APIs, and three more AI-for-science firms
 
+> **Superseded on one material point by a second research pass — see
+> [players/execution-platforms.md](players/execution-platforms.md) §3.** This file's "still
+> active" read on RXN for Chemistry / RoboRXN (§1 below) is now stale: pass 2 confirmed (GitHub
+> `rxn4chemistry` README + the live product's own in-app banner) that **the hosted platform and
+> all programmatic APIs go offline 2026-10-28.** The technology worked; the platform is being
+> switched off — a business-model ending, not the technology failing.
+
 Extends [W2-agent-customer.md](./W2-agent-customer.md) (gaps #1–3 in that file's "Gaps / what a
 deeper pass should chase" list). Compiled 2026-09-07.
 

@@ -89,6 +89,22 @@ not a search query:
 
 ---
 
+## 3a. New timing signal from pass 2: BIOSECURE Act grandfathering window
+
+Added 2026-09-11 — see [research/PASS-2-STATUS.md §2.4](research/PASS-2-STATUS.md) and
+[research/topics/buyer-side-and-cros.md §5](research/topics/buyer-side-and-cros.md). The
+BIOSECURE Act is pushing Western pharma away from WuXi-dependent Chinese CRO capacity. Firms with
+existing WuXi-dependent contracts sit inside a **live five-year grandfathering window** and have
+been explicitly advised by counsel (Arnold & Porter, June 2026) to start negotiating transition
+plans now. This is **the only externally-imposed clock found across two full research passes** —
+everything else in this plan is "whenever the professor/INIES conversations happen to land."
+Practically: if a pilot customer or design partner ever needs to be pitched with real urgency
+rather than "no rush," pharma capacity displaced by BIOSECURE is the one dated, real deadline to
+reference — not because Remote Labs is positioned to serve that specific demand yet (it isn't,
+Remote Labs has no regulated-pharma capability), but because it's evidence that *some* capacity
+buyers are being forced off their default supplier on a clock they didn't choose, which is exactly
+the kind of forcing function K1 has otherwise never observed.
+
 ## 4. Decision gates (unchanged from RESEARCH-PLAN.md §5, restated with what now triggers them)
 
 | Gate | What passes it | What we now know that's new |

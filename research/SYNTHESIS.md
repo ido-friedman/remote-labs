@@ -9,21 +9,42 @@ below traces back to a specific file in this directory.
 
 ## 1. Bottom line
 
+> **Superseded by a second research pass — see
+> [PASS-2-STATUS.md](PASS-2-STATUS.md).** The finding below is correct as far as it goes but
+> needs scoping: it holds specifically for **life sciences/chemistry execution**. Las Cumbres
+> Observatory is a documented, 15-year-old counterexample one field over — a working REST API,
+> published scheduler, commercial rate card, arms-length rental of physical *measurement*
+> (telescope time). And MOSIS (since 1981) shows the actual precedent for "a stranger rents
+> execution over an API from people who don't know them": a **machine-checkable pre-submission
+> check (design-rule checking)** that let a fab accept a design from someone it had never
+> vetted. Nobody has built the DRC equivalent for a wet-lab protocol — that gap, not the
+> existence of rental-over-API as a category, is the sharper finding. See
+> [topics/rent-vs-build-precedents.md](topics/rent-vs-build-precedents.md).
+
 **The desk research converges hard on one thing: nobody has found a single case of an
 external, arms-length, self-serve "agent buys physical experiments over an API" transaction,
-anywhere, from any supplier, at any price.** Every company touching this space — the dead
-generation and the current one — responded to wanting more physical throughput by **owning**
-a lab, not by buying capacity from someone else. This shows up independently in W1, W2, and
-three of the six addenda. It is the single most load-bearing finding in the whole pass, because
-it cuts directly against Claim 1 of CONCEPT.md ("the demand is new") in its strongest form —
-the demand for *physical experiments* looks real, but the demand for *buying them over an API
-from a third party* has never been observed, not even once, including from companies with
+anywhere, from any life-sciences/chemistry supplier, at any price.** Every company touching this
+space — the dead generation and the current one — responded to wanting more physical throughput
+by **owning** a lab, not by buying capacity from someone else. This shows up independently in W1,
+W2, and three of the six addenda. It is the single most load-bearing finding in the whole pass,
+because it cuts directly against Claim 1 of CONCEPT.md ("the demand is new") in its strongest
+form — the demand for *physical experiments* looks real, but the demand for *buying them over an
+API from a third party* has never been observed, not even once, including from companies with
 every incentive and enough capital to do it if it worked.
 
-That doesn't kill the thesis. It reframes it: the open question isn't "does anyone want more
-experiments" (yes, clearly) — it's "has anyone ever *chosen to rent* rather than *build*, and
-if not, why not." Nobody in this research pass could answer that, because it's never happened.
-That is exactly the kind of question a professor conversation resolves faster than more search.
+That doesn't kill the thesis. It reframes it — and pass 2 answered the reframed question below in
+full, then reframed it again. Pass 1 asked: "has anyone ever *chosen to rent* rather than
+*build*, and if not, why not?" Pass 2 found the answer is **yes, constantly, at ~$93B/yr** (the
+CRO industry) — that question was mis-specified, not unanswered (see §11 below). The question
+that actually replaces it, per
+[PASS-2-STATUS.md §2.7](PASS-2-STATUS.md#27-the-question-that-replaces-has-anyone-ever-rented):
+the best-resourced attempts on three continents — a $550M Flagship company (Lila), a public
+Chinese company with 300+ workstations (XtalPi), two 15-year-old marketplaces (Scientist.com,
+Science Exchange), and a frontier AI lab with unlimited budget (OpenAI × Ginkgo) — all had the
+incentive and the means to build metered, self-serve access, and each chose bilateral deals, FTE
+billing, equipment sales, or human concierges instead. **Something about this market keeps
+pulling suppliers toward human-mediated, relationship-priced delivery, and no file in this repo
+yet explains why.** That is the standing question now, not "has anyone ever rented."
 
 ---
 
@@ -42,10 +63,12 @@ That is exactly the kind of question a professor conversation resolves faster th
   Foundation grant) but it is 100% enterprise sales / account management. No API, no developer
   portal, no self-serve ordering found anywhere. This is evidence *against* an agent-driven
   customer existing today, not for it. [W1-W2-addendum-chemify](W1-W2-addendum-chemify.md)
-- IBM's RoboRXN — the one platform an external agent (ChemCrow) has actually used — is still
-  operating with strong reliability (83% single-step success, 3,000+ actions) but has no
-  self-serve external access or public pricing. The technology clearly works; the "buy it"
-  interface doesn't exist. [W2-addendum-roboRXN-and-firms](W2-addendum-roboRXN-and-firms.md)
+- IBM's RoboRXN — the one platform an external agent (ChemCrow) has actually used — ran with
+  strong reliability (83% single-step success, 3,000+ actions) but had no self-serve external
+  access or public pricing, and **pass 2 found the hosted platform and all programmatic APIs are
+  shutting down 2026-10-28** — the one platform an external agent ever drove is being switched
+  off. [W2-addendum-roboRXN-and-firms](W2-addendum-roboRXN-and-firms.md),
+  [players/execution-platforms.md §3](players/execution-platforms.md)
 - Enamine's REAL API is the closest thing to a live "programmatic chemistry" endpoint that
   exists — but it's catalog/quoting, not execution, and no vendor (Enamine, Mcule) discloses
   agent-originated order growth. A third-party `chemspace-mcp` server shows the ecosystem is
@@ -140,9 +163,11 @@ is "sell what Novonix/EL-CELL/NEI sell, as a self-serve API," not "invent a new 
   years later, unpivoted (if small/strained). So "zero demand" is too strong — the better read
   is **real but thin demand, insufficient for capital-heavy scale, survivable lean.**
   [W1-graveyard](W1-graveyard.md)
-- Technology was not cited as a cause of death anywhere in the sample. RoboRXN's continued
-  strong performance (83% single-step success) independently reinforces this — the automation
-  side has worked for years; nobody was blocked by robots not functioning.
+- Technology was not cited as a cause of death anywhere in the sample. RoboRXN's strong
+  performance (83% single-step success) while it operated independently reinforces this — the
+  automation side worked for years; nobody was blocked by robots not functioning. (RoboRXN's
+  hosted platform and APIs are shutting down 2026-10-28 per pass 2 — a demand/business-model
+  ending, not a technology failure; see §2 above.)
   [W2-addendum-roboRXN-and-firms](W2-addendum-roboRXN-and-firms.md)
 
 **What this means for the plan:** this is the worst-case answer for the "own the atoms"
@@ -152,12 +177,33 @@ to be that the *customer* has changed (agents), not that this generation will ex
 
 ---
 
-## 6. The reproducibility gap (W6 + addendum) — differentiator, still wide open
+## 6. The reproducibility gap (W6 + addendum) — real, but narrower than pass 1 claimed
 
-- The closest precedent for "selling reproducibility" is the Reproducibility Project: Cancer
-  Biology (COS + Science Exchange + eLife) — grant-funded, ~$52–75k/paper, only 46% of effects
-  replicated. This has only ever been funded as one-off academic grants, never packaged as a
-  standing commercial/API product. [W6-reproducibility](W6-reproducibility.md)
+> **Rewritten after pass 2 — the premise below ("nobody sells reproducibility") is false as
+> originally stated.** See [PASS-2-STATUS.md §2.2](PASS-2-STATUS.md).
+> [topics/trust-accreditation-market.md](topics/trust-accreditation-market.md) found that
+> proficiency testing / external quality assessment (PT/EQA) already does close to what this
+> section proposes, at real commercial scale: identical samples sent to independent labs,
+> agreement scored by z-scores/zeta-scores/Youden plots against a robust consensus value, sold
+> as a subscription, often regulator-mandated. **RIQAS has 85,000+ participating labs; Bio-Rad
+> EQAS 30,000+.** This was missed because W6 only searched academic replication (RP:CB) and
+> within-lab traceability (Riffyn) — PT/EQA, accreditation, and certified reference materials
+> (CRMs) were never in scope. The narrower claim survives: nobody sells **real-time, per-run,
+> machine-readable** trust attestation over an API — PT/EQA is quarterly, per-lab not per-run,
+> and human-mediated, with weeks of latency. That smaller gap is still real and still the
+> thesis's most defensible differentiator; it's just not "nobody sells reproducibility" as
+> flatly as originally written. Also: no evidence was found that any cloud lab has ever held
+> ISO/IEC 17025 accreditation — flagged as not fully closed, the highest-value single follow-up
+> from pass 2.
+
+- The closest precedent for "selling reproducibility" **in academic research specifically** is
+  the Reproducibility Project: Cancer Biology (COS + Science Exchange + eLife) — grant-funded,
+  ~$52–75k/paper, only 46% of effects replicated. This has only ever been funded as one-off
+  academic grants, never packaged as a standing commercial/API product.
+  [W6-reproducibility](W6-reproducibility.md) Note: Science Exchange, the CRO used for execution
+  here, is under-described in that file as pure replication-execution capacity — it is actually
+  a surviving commercial marketplace with $1B+ cumulative GMV; see
+  [topics/buyer-side-and-cros.md](topics/buyer-side-and-cros.md).
 - Riffyn — the closest commercial candidate for within-lab traceability — was **acquired by
   Siemens in 2022** and folded into their single-tenant Opcenter MES suite. The acquisition
   itself is evidence against Riffyn becoming a cross-lab trust product; its owner moved it the
@@ -165,12 +211,18 @@ to be that the *customer* has changed (agents), not that this generation will ex
 - DARPA's Replication Markets is scoped to social/behavioral science **by explicit program
   charter**, not by a discovered technical limit — no physical-science follow-on exists.
   [W3-W6-addendum-execution-traces](W3-W6-addendum-execution-traces.md)
+- **GLP requires a named human Study Director** — in direct tension with "no human in the loop"
+  for submission-grade pharma data. No FDA guidance mentions self-driving labs at all. This is a
+  hard constraint on the regulated-market version of this pitch.
+  [PASS-2-STATUS.md §2.2](PASS-2-STATUS.md)
 
 **What this means for the plan:** this remains the most defensible, least-contested part of
-the whole thesis. Nobody sells it, the one company that could have (Riffyn) got acquired away
-from it, and the funding pattern (one-off grants) confirms nobody has tried to make it a
-product. It is also the part of the plan requiring the least new invention — closest to
-"declare it, version it, monitor it" work the founder already knows how to do.
+the whole thesis, narrowed to its true shape: not "nobody sells trust," but "nobody sells
+*synchronous, per-invocation, machine-readable* trust." An entire commercial PT/EQA industry
+(~$1.4–1.5B/yr) already proves institutions will pay for cross-lab agreement evidence — it's a
+market to position against, not a market that doesn't exist. It is also the part of the plan
+requiring the least new invention — closest to "declare it, version it, monitor it" work the
+founder already knows how to do.
 
 ---
 
@@ -268,11 +320,12 @@ more desk research or require a live conversation.
    control list also gate domestic *acquisition* of precursor chemicals, not just export?** The
    addendum narrowed this question but didn't close it (§7) — it's the one open regulatory item
    most likely to gate whether a small lab can even acquire certain reagents at all.
-7. **[open, no clear next step found] Has any company, ever, chosen to rent physical
-   experiment capacity over an API instead of building it in-house — and if the answer is
-   truly never, why not?** This is the sharpest form of §1's overall finding. Every existing
-   research file has looked for this from a different angle (AI-for-science firms, CROs,
-   make-on-demand chemistry, RoboRXN, Chemify) and found the same negative result every time.
-   At some point the negative result itself becomes the finding, but it's worth naming directly
-   as a standing question rather than letting it sit implicitly across six files — anyone
-   pitching this thesis to an investor or the professor will be asked this exact thing.
+7. **[RETIRED, 2026-09 — answered by pass 2] Has any company, ever, chosen to rent physical
+   experiment capacity over an API instead of building it in-house?** Yes, constantly, at
+   ~$93B/yr — the CRO industry (outsourcing physical experiments) is a proven market, and
+   marketplaces for it are proven too (Scientist.com $1B+ GMV, Science Exchange). This question
+   was mis-specified, not unanswered — see
+   [PASS-2-STATUS.md §2.4](PASS-2-STATUS.md). The question that replaces it, now the standing
+   open item: **why has nobody built self-serve, *programmatic* execution on top of that proven
+   outsourcing demand** — both marketplaces above spent 15–19 years drifting *toward* human
+   mediation instead. See [PASS-2-STATUS.md §2.7](PASS-2-STATUS.md) for the full reframing.
